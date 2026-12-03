@@ -96,6 +96,7 @@ grep -rl "—" "$PROJECT_PATH" \
   --include="*.vue" --include="*.svelte" --include="*.html" \
   --include="*.json" --include="*.md" --include="*.mdx" \
   --include="*.txt" --include="*.yaml" --include="*.yml" \
+  --include="*.htm" --include="*.toml" --include="*.csv" \
   --exclude-dir=node_modules --exclude-dir=.git --exclude-dir=dist \
   --exclude-dir=build --exclude-dir=.next 2>/dev/null
 ```
@@ -156,6 +157,7 @@ grep -rn "—" "$PROJECT_PATH" \
   --include="*.vue" --include="*.svelte" --include="*.html" \
   --include="*.json" --include="*.md" --include="*.mdx" \
   --include="*.txt" --include="*.yaml" --include="*.yml" \
+  --include="*.htm" --include="*.toml" --include="*.csv" \
   --exclude-dir=node_modules --exclude-dir=.git --exclude-dir=dist \
   --exclude-dir=build --exclude-dir=.next 2>/dev/null
 ```
